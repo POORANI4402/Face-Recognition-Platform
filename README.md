@@ -100,5 +100,3 @@ Allows manual delete from UI (optional)
 ![image](https://github.com/user-attachments/assets/f0688941-7b91-4020-b1ac-c938853f8c57)
 
 
-## “This project is a part of a hackathon run by https://katomaran.com ”
-
